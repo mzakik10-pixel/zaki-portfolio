@@ -437,17 +437,20 @@ button, input, textarea, select {
   height: 170px;
   margin: 0 auto 20px;
   border-radius: 50%;
-  padding: 6px;
+  padding: 5px;
   background: #fff;
   border: 3px solid var(--border-dark);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
 }
 
 .avatar-wrapper img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 20%;
   border-radius: 50%;
+  transform: scale(1.14);
 }
 
 .profile-role-badge {
@@ -1765,3 +1768,98 @@ textarea.form-control {
     font-size: 2.6rem;
   }
 }
+
+/* ==========================================================================
+   INTERACTIVE ENHANCEMENTS
+   ========================================================================== */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0%;
+  background: linear-gradient(90deg, var(--primary), var(--secondary), var(--accent-yellow));
+  z-index: 9999;
+  transition: width 0.08s linear;
+}
+
+.site-header.scrolled {
+  box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);
+}
+
+.back-to-top {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  background: var(--primary);
+  color: #fff;
+  border: 2px solid var(--border-dark);
+  box-shadow: var(--shadow-sticker);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 95;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(16px);
+  transition: var(--transition);
+}
+
+.back-to-top.show {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.back-to-top:hover {
+  background: var(--primary-hover);
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px 0 var(--border-dark);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1), transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.btn, .filter-btn {
+  position: relative;
+  overflow: hidden;
+}
+
+.ripple {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  margin-left: -60px;
+  margin-top: -60px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.35);
+  transform: scale(0);
+  animation: rippleAnim 0.55s ease-out;
+  pointer-events: none;
+}
+
+@keyframes rippleAnim {
+  to {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+}
+
+.hero {
+  background: radial-gradient(500px circle at var(--sx, 80%) var(--sy, 20%), rgba(43, 89, 255, 0.14), transparent 60%),
+              radial-gradient(circle at 10% 80%, rgba(255, 117, 86, 0.08), transparent 40%),
+              var(--light-bg);
+}
+
