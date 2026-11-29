@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Muhammad Zaki Kurniawan | Portfolio - Apple Developer Academy Candidate</title>
+  <title>Muhammad Zaki Kurniawan | Portfolio</title>
   
   <!-- Meta tags for SEO & Social Sharing -->
   <meta name="description" content="Portfolio of Muhammad Zaki Kurniawan - Computer Science student at BINUS University focused on Intelligent Systems, Machine Learning recommendation systems, and UI/UX design." />
@@ -41,7 +41,6 @@
       <nav>
         <ul class="nav-links">
           <li><a href="#projects" class="nav-link">Projects</a></li>
-          <li><a href="#playgrounds" class="nav-link">Live Demos</a></li>
           <li><a href="#deck" class="nav-link">Deck Slides</a></li>
           <li><a href="#about" class="nav-link">About & Skills</a></li>
           <li><a href="#contact" class="nav-link">Contact</a></li>
@@ -68,7 +67,6 @@
           <span class="sticker sticker-yellow"><i class="fa-solid fa-hand-wave"></i> Hi, i am</span>
           <span class="sticker sticker-orange"><i class="fa-solid fa-code"></i> Developer</span>
           <span class="sticker sticker-blue"><i class="fa-solid fa-pen-nib"></i> UX Designer</span>
-          <span class="sticker sticker-green"><i class="fa-solid fa-apple-whole"></i> Apple Academy Candidate</span>
         </div>
 
         <h1 class="hero-title">
@@ -87,9 +85,6 @@
         <div class="hero-actions">
           <a href="#projects" class="btn btn-primary btn-sticker">
             <i class="fa-solid fa-layer-group"></i> Explore Projects
-          </a>
-          <a href="#playgrounds" class="btn btn-outline btn-sticker">
-            <i class="fa-solid fa-flask"></i> Interactive Demos
           </a>
           <a href="#contact" class="btn btn-outline btn-sticker">
             <i class="fa-solid fa-paper-plane"></i> Get in Touch
@@ -124,7 +119,6 @@
 
           <div class="avatar-wrapper">
             <img src="assets/images/profile.png" alt="Muhammad Zaki Kurniawan" />
-            <span class="profile-role-badge">Apple Academy Applicant</span>
           </div>
 
           <h2 class="profile-card-name">Muhammad Zaki Kurniawan</h2>
@@ -218,170 +212,6 @@
   </section>
 
   <!-- ==========================================================================
-       INTERACTIVE PLAYGROUNDS & SIMULATORS SECTION
-       ========================================================================== -->
-  <section id="playgrounds" class="section section-alt">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Interactive Demos</span>
-        <h2 class="section-title">Experience The Systems Live</h2>
-        <p class="section-desc">
-          Test the interactive algorithms and models built in Muhammad Zaki's projects directly within your browser.
-        </p>
-      </div>
-
-      <div class="playground-grid">
-        <!-- 1. GymBot Chat Simulator -->
-        <div class="playground-card">
-          <div class="playground-header">
-            <div class="playground-title">
-              <i class="fa-solid fa-dumbbell" style="color: var(--secondary);"></i>
-              GymBot: AI Fitness Chatbot
-            </div>
-            <div class="playground-status">
-              <span class="status-dot"></span> Qwen LoRA Active
-            </div>
-          </div>
-
-          <p style="font-size: 0.85rem; color: var(--muted); margin-bottom: 14px;">
-            Simulating the fine-tuned lightweight Qwen model answering fitness and workout planning queries tailored to personal time constraints.
-          </p>
-
-          <div class="chat-window">
-            <div id="gymChatMessages" class="chat-messages">
-              <div class="chat-bubble bot">
-                <div class="bot-name"><i class="fa-solid fa-robot"></i> GymBot (Qwen LoRA)</div>
-                <div class="bot-text">
-                  Halo! Saya GymBot, asisten kebugaran berbasis fine-tuned LLM. Beritahu saya target latihan Anda, waktu yang tersedia, atau pertanyaan seputar gym!
-                </div>
-              </div>
-              <div class="chat-bubble user">
-                Saya hanya punya waktu 30 menit setiap hari di gym dan ingin fokus menurunkan persentase lemak tubuh. Latihan apa yang paling efektif dengan waktu sesingkat itu?
-              </div>
-              <div class="chat-bubble bot">
-                <div class="bot-name"><i class="fa-solid fa-robot"></i> GymBot (Qwen LoRA)</div>
-                <div class="bot-text">
-                  Berikut adalah beberapa latihan yang dapat Anda lakukan dalam waktu 30 menit:<br><br>
-                  1. <strong>Warm-up:</strong> Ini bisa melibatkan gerakan ringan seperti berjalan kaki atau berlari untuk mengencangkan otot-otot Anda.<br>
-                  2. <strong>High-Intensity Circuit:</strong> Kombinasi compound movement seperti Goblet Squats dan Push Press tanpa jeda panjang.<br>
-                  3. <strong>Berenang / Cardio:</strong> Jika Anda tidak memiliki alat berat, berenang adalah cara terbaik membakar kalori secara menyeluruh.
-                </div>
-              </div>
-            </div>
-
-            <div class="chat-sample-prompts">
-              <span class="sample-chip gym-prompt-chip" data-prompt="Latihan dada tanpa alat">Latihan dada tanpa alat</span>
-              <span class="sample-chip gym-prompt-chip" data-prompt="Rekomendasi split latihan 3 hari">Split latihan 3 hari</span>
-              <span class="sample-chip gym-prompt-chip" data-prompt="Saya punya waktu 30 menit setiap hari">Waktu 30 menit</span>
-            </div>
-
-            <div class="chat-input-bar">
-              <input type="text" id="gymChatInput" placeholder="Ketik pertanyaan gym di sini..." />
-              <button id="gymChatSend" class="chat-send-btn" aria-label="Send Message">
-                <i class="fa-solid fa-arrow-up"></i>
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <!-- 2. Hybrid Movie Recommender Simulator -->
-        <div class="playground-card">
-          <div class="playground-header">
-            <div class="playground-title">
-              <i class="fa-solid fa-film" style="color: var(--primary);"></i>
-              Hybrid Movie Recommender
-            </div>
-            <div class="playground-status">
-              <span class="status-dot"></span> Dual-Engine Active
-            </div>
-          </div>
-
-          <p style="font-size: 0.85rem; color: var(--muted); margin-bottom: 14px;">
-            Combines <strong>Content-Based Filtering</strong> with <strong>Demographic Filtering</strong> to dynamically generate personalized film rankings.
-          </p>
-
-          <div class="recommender-form">
-            <div class="form-group-row">
-              <div>
-                <label class="input-label" for="userAge">Age (Umur):</label>
-                <input type="number" id="userAge" class="form-input" value="18" min="12" max="90" />
-              </div>
-              <div>
-                <label class="input-label" for="userGender">Gender (Jenis Kelamin):</label>
-                <select id="userGender" class="form-select">
-                  <option value="M">M (Male)</option>
-                  <option value="F">F (Female)</option>
-                </select>
-              </div>
-              <div>
-                <label class="input-label" for="userOccupation">Occupation (Pekerjaan):</label>
-                <select id="userOccupation" class="form-select">
-                  <option value="programmer" selected>Programmer</option>
-                  <option value="student">Student</option>
-                  <option value="designer">Designer</option>
-                  <option value="executive">Executive</option>
-                </select>
-              </div>
-            </div>
-
-            <div>
-              <label class="input-label" for="userFavMovie">Film Favoritmu (Content-Based Seed):</label>
-              <select id="userFavMovie" class="form-select">
-                <option value="Seven (Se7en) (1995)">Seven (Se7en) (1995) [Crime / Mystery]</option>
-                <option value="The Matrix (1999)">The Matrix (1999) [Sci-Fi / Action]</option>
-                <option value="Interstellar (2014)">Interstellar (2014) [Sci-Fi / Adventure]</option>
-                <option value="Inception (2010)">Inception (2010) [Sci-Fi / Thriller]</option>
-              </select>
-            </div>
-
-            <button id="recommendMovieBtn" class="btn btn-primary btn-sticker" style="width: 100%;">
-              <i class="fa-solid fa-wand-magic-sparkles"></i> Rekomendasikan Film!
-            </button>
-
-            <!-- Results List Box -->
-            <div class="recommendations-result">
-              <div class="result-header">
-                <span><i class="fa-solid fa-check-circle" style="color: var(--accent-green);"></i> Ini dia rekomendasi terbaik untukmu:</span>
-                <span style="font-size: 0.72rem; color: var(--muted);">Hybrid Algorithm Output</span>
-              </div>
-              <ul id="recResultsList" class="rec-list">
-                <li class="rec-item">
-                  <div>
-                    <div class="rec-item-title">1. Usual Suspects, The (1995)</div>
-                    <div style="font-size: 0.75rem; color: var(--muted);">Mystery, Thriller</div>
-                  </div>
-                  <div class="rec-rating"><i class="fa-solid fa-star"></i> 4.60 ★</div>
-                </li>
-                <li class="rec-item">
-                  <div>
-                    <div class="rec-item-title">2. The Matrix (1999)</div>
-                    <div style="font-size: 0.75rem; color: var(--muted);">Sci-Fi, Action</div>
-                  </div>
-                  <div class="rec-rating"><i class="fa-solid fa-star"></i> 4.52 ★</div>
-                </li>
-                <li class="rec-item">
-                  <div>
-                    <div class="rec-item-title">3. Exotica (1994)</div>
-                    <div style="font-size: 0.75rem; color: var(--muted);">Drama, Mystery</div>
-                  </div>
-                  <div class="rec-rating"><i class="fa-solid fa-star"></i> 4.02 ★</div>
-                </li>
-                <li class="rec-item">
-                  <div>
-                    <div class="rec-item-title">4. Antonia's Line (1995)</div>
-                    <div style="font-size: 0.75rem; color: var(--muted);">Drama, Comedy</div>
-                  </div>
-                  <div class="rec-rating"><i class="fa-solid fa-star"></i> 3.94 ★</div>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==========================================================================
        ORIGINAL PRESENTATION DECK SLIDES VIEWER
        ========================================================================== -->
   <section id="deck" class="section">
@@ -464,18 +294,6 @@
                 </p>
               </div>
             </div>
-
-            <div class="timeline-item">
-              <div class="timeline-dot"><i class="fa-solid fa-apple-whole"></i></div>
-              <div class="timeline-content">
-                <h4>Apple Developer Academy Indonesia Candidate</h4>
-                <div class="timeline-period">2025–2026 Cohort Aspirant</div>
-                <p>
-                  Committed to applying Challenge Based Learning (CBL) to build world-class, accessible iOS and cross-platform solutions solving real societal challenges.
-                </p>
-              </div>
-            </div>
-          </div>
         </div>
 
         <!-- Technical Skill Sets -->
@@ -696,7 +514,6 @@
       <div class="footer-links">
         <a href="#hero">Back to Top</a>
         <a href="#projects">Projects</a>
-        <a href="#playgrounds">Live Demos</a>
         <a href="#deck">Slide Deck</a>
         <a href="#contact">Contact</a>
       </div>
